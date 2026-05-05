@@ -13,7 +13,7 @@ async def info():
     # get host ip address
     s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
     s.connect(("8.8.8.8", 80))
-    host_address = s.getsockname()[0])
+    host_address = s.getsockname()[0]
     s.close()
 
     machine_info = {
